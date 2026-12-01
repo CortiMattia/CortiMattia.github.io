@@ -14,6 +14,17 @@ export interface NewsItem {
 // Add, remove or reorder news items here. Items are displayed in array order
 // (keep reverse chronological). Homepage shows the first 4; /news shows all.
 export const newsItems: NewsItem[] = [
+    {
+    year: "2026",
+    date: "1 December 2026",
+    category: "Publication",
+    title: "Optimized high-order IMEX-RK schemes for degenerate diffusion-reaction problems with application to travelling-wave phenomena",
+    summary: "This article investigates implicit–explicit Runge–Kutta schemes for reaction and degenerate diffusion–reaction problems that admit travelling-wave solutions. The proposed time integrators are designed to resolve sharp propagating fronts accurately, while a semi-implicit formulation provides a targeted treatment of stiffness. Coupled with high-order polygonal discontinuous Galerkin spatial discretisation, the framework offers a flexible and robust approach for multiscale dynamics on complex geometries.",
+    image: "/images/news/gray-scott-patterns.gif",
+    venue: "Journal of Computational Physics",
+    linkLabel: "Read article",
+    linkUrl: "https://doi.org/10.1016/j.jcp.2026.115627",
+  },
   {
     year: "2026",
     date: "1 November 2026",
