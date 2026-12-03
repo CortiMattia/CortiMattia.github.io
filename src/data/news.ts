@@ -14,6 +14,17 @@ export interface NewsItem {
 // Add, remove or reorder news items here. Items are displayed in array order
 // (keep reverse chronological). Homepage shows the first 4; /news shows all.
 export const newsItems: NewsItem[] = [
+      {
+      year: "2026",
+      date: "3 December 2026",
+      category: "MEDIA",
+      title: "Alzheimer's, the mathematical challenge of the last mile",
+      summary: "Frontiere, the Politecnico di Milano research magazine, published an interview with Paola F. Antonietti and me about our whole-brain model linking amyloid-β accumulation and cerebral blood flow in Alzheimer's disease. We discuss how the work grew out of my PhD, how it fits within the BraiNum project, and what is still needed to bring the model to clinical practice, the \"last mile\". We also present AHEAD, our hybrid computational and machine-learning project for personalised patient monitoring.",
+      image: "/images/news/frontiere-2026.jpeg",
+      venue: "Frontiere – Politecnico di Milano",
+      linkLabel: "Read the interview",
+      linkUrl: "https://www.frontiere.polimi.it/en/detail/alzheimers-mathematical-challenge-last-mile-paola-antonietti-mattia-corti",
+    },
     {
     year: "2026",
     date: "1 December 2026",
